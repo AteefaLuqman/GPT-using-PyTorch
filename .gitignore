@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+checkpoints/*.pt
+checkpoints/*.json
+!checkpoints/.gitkeep
+.venv/
+venv/
+*.egg-info/
+.DS_Store
