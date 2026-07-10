@@ -2,7 +2,7 @@
 
 A from-scratch PyTorch implementation of a GPT-style decoder-only Transformer, trained character-level on the Tiny Shakespeare dataset. No `nn.Transformer`, `nn.MultiheadAttention`, or `nn.TransformerDecoder` — every component (embeddings, causal multi-head self-attention, feed-forward blocks, the full model) is implemented from first principles.
 
-This follows the same from-scratch philosophy as this author's other implementations of the [original Transformer](.) and [Vision Transformer (ViT)](.): understand the paper, then build every matrix multiplication yourself instead of calling a high-level module.
+This follows the from-scratch philosophy: understand the paper, then build every matrix multiplication yourself instead of calling a high-level module.
 
 ## Architecture
 
